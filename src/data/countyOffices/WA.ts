@@ -1,0 +1,83 @@
+import { CountyOffice } from "@/types";
+
+export const WA_COUNTIES: CountyOffice[] = [
+  {
+    county: "King",
+    name: "King County Recorder's Office",
+    address: "500 4th Ave, Room 311, Seattle, WA 98104",
+    phone: "(206) 296-1570",
+    website: "https://kingcounty.gov/en/dept/records-licensing/records-licensing-services/records-recording",
+    hours: "Monday–Friday 8:30 AM – 4:30 PM",
+  },
+  {
+    county: "Pierce",
+    name: "Pierce County Auditor",
+    address: "2401 S 35th St, Suite 200, Tacoma, WA 98409",
+    phone: "(253) 798-7430",
+    website: "https://www.piercecountywa.gov/169/Auditor",
+    hours: "Monday–Friday 8:30 AM – 4:30 PM",
+  },
+  {
+    county: "Snohomish",
+    name: "Snohomish County Auditor",
+    address: "3000 Rockefeller Ave, M/S 505, Everett, WA 98201",
+    phone: "(425) 388-3483",
+    hours: "Monday–Friday 8:30 AM – 4:30 PM",
+  },
+  {
+    county: "Spokane",
+    name: "Spokane County Auditor",
+    address: "1116 W Broadway Ave, Spokane, WA 99260",
+    phone: "(509) 477-2320",
+    hours: "Monday–Friday 8:30 AM – 5:00 PM",
+  },
+  {
+    county: "Clark",
+    name: "Clark County Auditor",
+    address: "1300 Franklin St, Suite 100, Vancouver, WA 98660",
+    phone: "(564) 397-2380",
+    hours: "Monday–Friday 8:00 AM – 5:00 PM",
+  },
+  {
+    county: "Thurston",
+    name: "Thurston County Auditor",
+    address: "2000 Lakeridge Dr SW, Olympia, WA 98502",
+    phone: "(360) 786-5408",
+    hours: "Monday–Friday 8:00 AM – 5:00 PM",
+  },
+  {
+    county: "Kitsap",
+    name: "Kitsap County Auditor",
+    address: "614 Division St, Port Orchard, WA 98366",
+    phone: "(360) 337-7164",
+    hours: "Monday–Friday 8:00 AM – 4:30 PM",
+  },
+  {
+    county: "Yakima",
+    name: "Yakima County Auditor",
+    address: "128 N 2nd St, Room 117, Yakima, WA 98901",
+    phone: "(509) 574-1340",
+    hours: "Monday–Friday 8:30 AM – 4:30 PM",
+  },
+  {
+    county: "Whatcom",
+    name: "Whatcom County Auditor",
+    address: "311 Grand Ave, Suite 103, Bellingham, WA 98225",
+    phone: "(360) 778-5100",
+    hours: "Monday–Friday 8:30 AM – 4:30 PM",
+  },
+  {
+    county: "Benton",
+    name: "Benton County Auditor",
+    address: "620 Market St, Prosser, WA 99350",
+    phone: "(509) 736-3071",
+    hours: "Monday–Friday 8:00 AM – 5:00 PM",
+  },
+  {
+    county: "Skagit",
+    name: "Skagit County Auditor",
+    address: "700 S 2nd St, Room 201, Mount Vernon, WA 98273",
+    phone: "(360) 416-1700",
+    hours: "Monday–Friday 8:30 AM – 4:30 PM",
+  },
+];

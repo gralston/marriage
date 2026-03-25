@@ -1,0 +1,76 @@
+import { CountyOffice } from "@/types";
+
+export const NH_COUNTIES: CountyOffice[] = [
+  {
+    county: "Hillsborough",
+    name: "Manchester City Clerk",
+    address: "1 City Hall Plaza, Manchester, NH 03101",
+    phone: "(603) 624-6455",
+    website: "https://www.manchesternh.gov/Departments/City-Clerk",
+    hours: "Monday–Friday 8:30 AM – 5:00 PM",
+  },
+  {
+    county: "Rockingham",
+    name: "Salem Town Clerk",
+    address: "33 Geremonty Dr, Salem, NH 03079",
+    phone: "(603) 890-2090",
+    hours: "Monday–Friday 8:00 AM – 4:30 PM",
+  },
+  {
+    county: "Merrimack",
+    name: "Concord City Clerk",
+    address: "41 Green St, Concord, NH 03301",
+    phone: "(603) 225-8500",
+    website: "https://www.concordnh.gov/161/City-Clerk",
+    hours: "Monday–Friday 8:00 AM – 4:30 PM",
+  },
+  {
+    county: "Strafford",
+    name: "Dover City Clerk",
+    address: "288 Central Ave, Dover, NH 03820",
+    phone: "(603) 516-6018",
+    hours: "Monday–Friday 8:30 AM – 4:30 PM",
+  },
+  {
+    county: "Grafton",
+    name: "Lebanon City Clerk",
+    address: "51 N Park St, Lebanon, NH 03766",
+    phone: "(603) 448-3054",
+    hours: "Monday–Friday 8:00 AM – 4:30 PM",
+  },
+  {
+    county: "Cheshire",
+    name: "Keene City Clerk",
+    address: "3 Washington St, Keene, NH 03431",
+    phone: "(603) 352-0133",
+    hours: "Monday–Friday 8:00 AM – 4:30 PM",
+  },
+  {
+    county: "Belknap",
+    name: "Laconia City Clerk",
+    address: "45 Beacon St E, Laconia, NH 03246",
+    phone: "(603) 527-1265",
+    hours: "Monday–Friday 8:30 AM – 4:30 PM",
+  },
+  {
+    county: "Sullivan",
+    name: "Claremont City Clerk",
+    address: "58 Opera House Sq, Claremont, NH 03743",
+    phone: "(603) 542-7002",
+    hours: "Monday–Friday 8:00 AM – 4:30 PM",
+  },
+  {
+    county: "Carroll",
+    name: "Conway Town Clerk",
+    address: "1634 E Main St, Center Conway, NH 03813",
+    phone: "(603) 447-3811",
+    hours: "Monday–Friday 8:30 AM – 4:30 PM",
+  },
+  {
+    county: "Coos",
+    name: "Berlin City Clerk",
+    address: "168 Main St, Berlin, NH 03570",
+    phone: "(603) 752-7532",
+    hours: "Monday–Friday 8:30 AM – 4:00 PM",
+  },
+];
