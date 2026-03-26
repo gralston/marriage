@@ -20,7 +20,13 @@ export const NE: StateMarriageRecords = {
   countyInfo: { officeTitle: "County Clerk", notes: "Marriage certificates can also be obtained from the County Clerk in the county where the license was issued." },
   fees: { stateFee: 16, countyFeeRange: "$5–$15", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protection order proceedings",
+      howToClaim: "Filing fees and costs are waived for petitioners seeking domestic abuse protection orders. Contact the County Clerk or Vital Records at (402) 471-2871.",
+      citation: "Neb. Rev. Stat. § 42-924.02",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (402) 471-2871 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

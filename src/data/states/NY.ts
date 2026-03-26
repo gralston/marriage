@@ -58,7 +58,17 @@ export const NY: StateMarriageRecords = {
     acceptableIdUrl: "https://www.health.ny.gov/vital_records/marriage.htm",
     notes: "NYC marriages have a separate request process through the NYC City Clerk's Office.",
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Applicants who need the record for public assistance, Social Security, or veterans benefits",
+      howToClaim: "Indicate on your application that the record is needed for public assistance, Social Security, or VA benefits. No fee is charged for these purposes.",
+      citation: "New York Public Health Law § 4174",
+    },
+    {
+      eligibility: "Indigent individuals who cannot afford the fee",
+      howToClaim: "Submit a written request explaining financial hardship. The city or town clerk may waive the fee at their discretion.",
+    },
+  ],
   specialNotes: [
     "NYC marriages: Contact the NYC City Clerk's Office at (212) 669-2400 or cityclerk.nyc.gov. The state DOH does NOT have NYC marriage records.",
     "New York has had marriage equality since July 24, 2011.",

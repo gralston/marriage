@@ -20,7 +20,13 @@ export const ND: StateMarriageRecords = {
   countyInfo: { officeTitle: "County Recorder", notes: "Marriage certificates can also be obtained from the County Recorder in the county where the license was issued." },
   fees: { stateFee: 7, countyFeeRange: "$5–$10", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protection order proceedings",
+      howToClaim: "Filing fees and costs are waived for petitioners seeking domestic violence protection orders. Contact the County Recorder or Vital Records at (701) 328-2360.",
+      citation: "N.D. Cent. Code § 14-07.1-04",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (701) 328-2360 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

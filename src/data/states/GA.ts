@@ -43,7 +43,13 @@ export const GA: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Victims of family violence needing records for protective orders",
+      howToClaim: "Fees may be waived when the record is needed in connection with a Temporary Protective Order (TPO) proceeding. Contact the Probate Court or Vital Records at (404) 679-4702.",
+      citation: "O.C.G.A. § 19-13-3",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (404) 679-4702 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

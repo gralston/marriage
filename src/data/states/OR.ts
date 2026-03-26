@@ -20,7 +20,17 @@ export const OR: StateMarriageRecords = {
   countyInfo: { officeTitle: "County Clerk", notes: "Marriage certificates can also be obtained from the County Clerk in the county where the license was issued." },
   fees: { stateFee: 20, countyFeeRange: "$10–$20", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for Family Abuse Prevention Act (FAPA) restraining order proceedings",
+      howToClaim: "Filing fees and related costs are waived for petitioners seeking FAPA restraining orders. Contact the County Clerk or the Center for Health Statistics at (971) 673-1190.",
+      citation: "ORS § 107.718",
+    },
+    {
+      eligibility: "Homeless individuals",
+      howToClaim: "Contact the Center for Health Statistics at (971) 673-1190 to request a fee waiver. A letter from a shelter or social services provider may be required.",
+    },
+  ],
   noIdWorkaround: "Contact the Center for Health Statistics at (971) 673-1190 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

@@ -57,7 +57,27 @@ export const FL: StateMarriageRecords = {
     ],
     acceptableIdUrl: "https://www.floridahealth.gov/certificates/certificates/marriage/index.html",
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Unaccompanied homeless youth (age 16+)",
+      howToClaim: "Fee waived for unaccompanied homeless youth certified under the McKinney-Vento Act by a school district liaison.",
+      citation: "Florida Statute § 382.0255",
+    },
+    {
+      eligibility: "Former foster care youth",
+      howToClaim: "Fee waived for young adults who are, or were at age 18, in the custody of the Department of Children and Families.",
+      citation: "Florida Statute § 382.0255",
+    },
+    {
+      eligibility: "Veterans (for VA purposes)",
+      howToClaim: "Records for Veterans Administration purposes are provided at no charge.",
+    },
+    {
+      eligibility: "Inmates (re-entry)",
+      howToClaim: "Fee waived for inmates acquiring identification documents before release from a state correctional facility.",
+      citation: "Florida Statute § 382.0255",
+    },
+  ],
   specialNotes: [
     "Florida marriage certificates are among the most affordable in the nation at $5 for a state copy.",
     "Florida has a 3-day waiting period for marriage licenses unless both parties complete a 4-hour premarital course.",

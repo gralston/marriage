@@ -43,7 +43,17 @@ export const CT: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for restraining order proceedings",
+      howToClaim: "Fees may be waived for applicants seeking family violence restraining orders. Contact the Town Clerk or Vital Records at (860) 509-7897.",
+      citation: "Conn. Gen. Stat. § 46b-15",
+    },
+    {
+      eligibility: "Indigent individuals who cannot afford the fee",
+      howToClaim: "File an application for a fee waiver with the court demonstrating financial hardship. Proof of public assistance may be required.",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (860) 509-7897 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

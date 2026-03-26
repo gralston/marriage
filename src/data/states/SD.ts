@@ -20,7 +20,13 @@ export const SD: StateMarriageRecords = {
   countyInfo: { officeTitle: "Register of Deeds", notes: "Marriage certificates can also be obtained from the Register of Deeds in the county where the license was issued." },
   fees: { stateFee: 15, countyFeeRange: "$5–$15", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protection order proceedings",
+      howToClaim: "Filing fees may be waived for petitioners seeking domestic abuse protection orders. Contact the Register of Deeds or Vital Records at (605) 773-4961.",
+      citation: "SDCL § 25-10-3",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (605) 773-4961 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

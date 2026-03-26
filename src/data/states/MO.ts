@@ -20,7 +20,13 @@ export const MO: StateMarriageRecords = {
   countyInfo: { officeTitle: "Recorder of Deeds", notes: "Marriage certificates can also be obtained from the Recorder of Deeds in the county where the license was issued. In St. Louis City, contact the Recorder of Deeds directly." },
   fees: { stateFee: 15, countyFeeRange: "$5–$15", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for adult abuse orders of protection",
+      howToClaim: "Fees are waived for petitioners filing for full orders of protection under the Adult Abuse Act. Contact the Recorder of Deeds or Vital Records at (573) 751-6387.",
+      citation: "Mo. Rev. Stat. § 455.073",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (573) 751-6387 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

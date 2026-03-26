@@ -42,7 +42,17 @@ export const DC: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for civil protection order proceedings",
+      howToClaim: "Filing fees and related costs are waived for petitioners seeking civil protection orders. Contact the Vital Records Division at (202) 442-9009.",
+      citation: "D.C. Code § 16-1003(c)",
+    },
+    {
+      eligibility: "Indigent individuals who cannot afford the fee",
+      howToClaim: "File a petition to proceed in forma pauperis with the DC Superior Court. The court may waive fees for qualifying individuals.",
+    },
+  ],
   noIdWorkaround: "Contact the Vital Records Division at (202) 442-9009 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

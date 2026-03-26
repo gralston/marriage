@@ -20,7 +20,13 @@ export const ME: StateMarriageRecords = {
   countyInfo: { officeTitle: "Town Clerk", notes: "Maine uses towns rather than counties for vital records. Marriage certificates can also be obtained from the Town Clerk where the marriage took place." },
   fees: { stateFee: 15, countyFeeRange: "$10–$15", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protection from abuse order proceedings",
+      howToClaim: "Filing fees and costs are waived for petitioners seeking protection from abuse orders. Contact the Town Clerk or Vital Records at (207) 287-3181.",
+      citation: "19-A M.R.S. § 4007",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (207) 287-3181 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

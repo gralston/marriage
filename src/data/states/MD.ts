@@ -20,7 +20,18 @@ export const MD: StateMarriageRecords = {
   countyInfo: { officeTitle: "Clerk of the Circuit Court", notes: "Marriage certificates can also be obtained from the Clerk of the Circuit Court in the county (or Baltimore City) where the license was issued." },
   fees: { stateFee: 10, countyFeeRange: "$5–$10", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Indigent individuals who cannot afford the fee",
+      howToClaim: "Submit a written request explaining financial hardship. Include proof of public assistance (SNAP, Medicaid, TANF) if available.",
+      citation: "Md. Code Ann., Health-Gen. § 4-215(d)",
+    },
+    {
+      eligibility: "Domestic violence victims needing records for protective orders",
+      howToClaim: "Provide documentation such as a protective order or letter from a domestic violence program. Contact the Division of Vital Records at (410) 764-3038.",
+      citation: "Md. Code Ann., Health-Gen. § 4-215",
+    },
+  ],
   noIdWorkaround: "Contact the Division of Vital Records at (410) 764-3038 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

@@ -57,7 +57,17 @@ export const TX: StateMarriageRecords = {
     ],
     acceptableIdUrl: "https://www.dshs.texas.gov/vital-statistics/acceptable-identification-id",
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Applicants requesting a marriage certificate for voter ID purposes",
+      howToClaim: "Submit a completed Election Identification Certificate application. The marriage certificate fee is waived when needed to obtain a voter ID.",
+      citation: "Texas Election Code § 63.0101",
+    },
+    {
+      eligibility: "Veterans requesting records for VA benefits",
+      howToClaim: "Provide documentation of veteran status (DD-214 or VA letter). Records requested for Veterans Administration purposes are provided at no charge.",
+    },
+  ],
   specialNotes: [
     "Texas marriage licenses are issued by the county clerk. The marriage certificate is filed with the same office after the ceremony.",
     "Informal (common-law) marriages can be registered with the county clerk by filing a Declaration of Informal Marriage.",

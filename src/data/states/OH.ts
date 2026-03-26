@@ -20,7 +20,12 @@ export const OH: StateMarriageRecords = {
   countyInfo: { officeTitle: "Probate Court", notes: "Marriage certificates can also be obtained from the Probate Court in the county where the license was issued." },
   fees: { stateFee: 7, countyFeeRange: "$5–$10", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Indigent individuals filing for court purposes",
+      howToClaim: "File an affidavit of indigency with the Probate Court. The court may waive the fee for certified copies needed for legal proceedings.",
+    },
+  ],
   noIdWorkaround: "Contact Vital Statistics at (614) 466-2531 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

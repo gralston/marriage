@@ -7,6 +7,7 @@ import { IntakeAnswers, Circumstance } from "@/types";
 import { US_STATES, US_TERRITORIES } from "@/data/usStates";
 import { getStateData, getAvailableStates } from "@/data/states";
 import { getCountyFromZip, hasZipLookup } from "@/lib/zipToCounty";
+import { trackWizardStep, trackWizardComplete } from "@/lib/analytics";
 
 const BASE_STEPS = [
   "marriageState",
@@ -93,10 +94,13 @@ export default function IntakeWizard() {
 
   function next() {
     if (currentStep < steps.length - 1) {
+      const nextStep = steps[currentStep + 1];
+      trackWizardStep(nextStep, answers.marriageState);
       setCurrentStep((s) => s + 1);
     } else {
       // Submit — encode answers as URL params
       const hasId = !answers.circumstances!.includes("no-id");
+      trackWizardComplete(answers.marriageState!, answers.reason!, hasId);
       const params = new URLSearchParams({
         state: answers.marriageState!,
         hasId: String(hasId),

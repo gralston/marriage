@@ -59,7 +59,22 @@ export const CA: StateMarriageRecords = {
     acceptableIdUrl: "https://www.cdph.ca.gov/Programs/CHSI/Pages/Vital-Records.aspx",
     notes: "A notarized sworn statement may be required for third-party requests.",
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "People experiencing homelessness",
+      howToClaim: "Submit an affidavit signed by a homeless services provider certifying the applicant's homeless status.",
+      citation: "California Health & Safety Code § 103526.5",
+    },
+    {
+      eligibility: "Domestic violence victims needing records for protective orders or safety planning",
+      howToClaim: "Provide documentation from a domestic violence shelter, agency, or law enforcement. Contact CDPH at (916) 445-2684 to request the waiver.",
+    },
+    {
+      eligibility: "Youth currently or formerly in foster care",
+      howToClaim: "Request through the county child welfare agency or social worker.",
+      citation: "California Health & Safety Code § 103526.7",
+    },
+  ],
   applicationFormUrl: "https://www.cdph.ca.gov/CDPH%20Document%20Library/ControlledForms/VS111.pdf",
   specialNotes: [
     "Confidential marriage certificates are available only to the spouses named on the certificate.",

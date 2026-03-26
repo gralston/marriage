@@ -20,7 +20,13 @@ export const NC: StateMarriageRecords = {
   countyInfo: { officeTitle: "Register of Deeds", notes: "Marriage certificates can also be obtained from the Register of Deeds in the county where the license was issued." },
   fees: { stateFee: 24, countyFeeRange: "$10–$25", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protective order proceedings",
+      howToClaim: "Fees may be waived when the record is needed in connection with a domestic violence protective order. Contact the Register of Deeds or Vital Records at (919) 733-3000.",
+      citation: "N.C. Gen. Stat. § 50B-2",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (919) 733-3000 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

@@ -24,7 +24,13 @@ export const ID: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Attorney"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protection order proceedings",
+      howToClaim: "Court filing fees and related costs may be waived for petitioners seeking domestic violence protection orders. Contact the County Recorder.",
+      citation: "Idaho Code § 39-6306",
+    },
+  ],
   specialNotes: [
     "Idaho marriage certificates are only available from the county Recorder's office — the state does not maintain marriage records.",
   ],

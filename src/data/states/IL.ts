@@ -43,7 +43,16 @@ export const IL: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Homeless individuals",
+      howToClaim: "Submit a letter from a homeless shelter or social services agency certifying homeless status. The fee may be waived at the registrar's discretion.",
+    },
+    {
+      eligibility: "Domestic violence victims seeking records for protective orders or safety planning",
+      howToClaim: "Provide documentation from a domestic violence agency, law enforcement, or the courts. Contact the County Clerk or Vital Records at (217) 782-6553.",
+    },
+  ],
   specialNotes: [
     "For marriages before 1962, contact the County Clerk in the county where the license was issued.",
     "Cook County (Chicago) marriages: contact the Cook County Clerk at (312) 603-5656.",

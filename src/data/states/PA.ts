@@ -20,7 +20,17 @@ export const PA: StateMarriageRecords = {
   countyInfo: { officeTitle: "Register of Wills / Clerk of Orphans' Court", notes: "Marriage certificates can also be obtained from the county office (varies by county — may be the Register of Wills, Clerk of Orphans' Court, or Marriage License Bureau)." },
   fees: { stateFee: 20, countyFeeRange: "$5–$20", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Indigent individuals who cannot afford the fee",
+      howToClaim: "File a petition with the court requesting a fee waiver based on financial hardship. Proof of public assistance enrollment may be required.",
+    },
+    {
+      eligibility: "Domestic violence victims needing records for Protection From Abuse (PFA) orders",
+      howToClaim: "Fees may be waived when the record is needed in connection with a PFA proceeding. Contact the county Register of Wills or Vital Records at (724) 656-3100.",
+      citation: "23 Pa.C.S. § 6106(b)",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (724) 656-3100 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

@@ -20,7 +20,13 @@ export const MS: StateMarriageRecords = {
   countyInfo: { officeTitle: "Circuit Clerk", notes: "Marriage certificates can also be obtained from the Circuit Clerk in the county where the license was issued." },
   fees: { stateFee: 15, countyFeeRange: "$5–$10", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protection order proceedings",
+      howToClaim: "Filing fees may be waived for petitioners seeking domestic violence protection orders. Contact the Circuit Clerk or Vital Records at (601) 576-7960.",
+      citation: "Miss. Code Ann. § 93-21-11",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (601) 576-7960 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

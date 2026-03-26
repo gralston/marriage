@@ -42,7 +42,13 @@ export const DE: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protection from abuse proceedings",
+      howToClaim: "Filing fees and related costs are waived for petitioners seeking Protection from Abuse orders. Contact the Clerk of the Peace or Vital Statistics at (302) 744-4549.",
+      citation: "10 Del. C. § 1045",
+    },
+  ],
   noIdWorkaround: "Contact Vital Statistics at (302) 744-4549 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

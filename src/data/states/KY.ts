@@ -20,7 +20,13 @@ export const KY: StateMarriageRecords = {
   countyInfo: { officeTitle: "County Clerk", notes: "Marriage certificates can also be obtained from the County Clerk where the license was issued." },
   fees: { stateFee: 6, countyFeeRange: "$5–$6", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protective order proceedings",
+      howToClaim: "Filing fees and related costs are waived for petitioners seeking domestic violence protective orders. Contact the County Clerk or Vital Statistics at (502) 564-4212.",
+      citation: "KRS § 403.735",
+    },
+  ],
   noIdWorkaround: "Contact Vital Statistics at (502) 564-4212 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

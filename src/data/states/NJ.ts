@@ -20,7 +20,17 @@ export const NJ: StateMarriageRecords = {
   countyInfo: { officeTitle: "Municipal Registrar / County Clerk", notes: "Marriage certificates can also be obtained from the local registrar in the municipality where the marriage took place, or the County Clerk." },
   fees: { stateFee: 25, countyFeeRange: "$10–$25", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for restraining order proceedings",
+      howToClaim: "Fees may be waived when the record is needed in connection with a domestic violence restraining order. Contact the local registrar or Vital Statistics at (609) 292-4087.",
+      citation: "N.J.S.A. § 2C:25-29",
+    },
+    {
+      eligibility: "Indigent individuals",
+      howToClaim: "Submit proof of financial hardship or public assistance enrollment. The registrar may waive the fee at their discretion.",
+    },
+  ],
   noIdWorkaround: "Contact Vital Statistics at (609) 292-4087 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

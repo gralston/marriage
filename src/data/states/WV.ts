@@ -20,7 +20,13 @@ export const WV: StateMarriageRecords = {
   countyInfo: { officeTitle: "County Clerk", notes: "Marriage certificates can also be obtained from the County Clerk in the county where the license was issued." },
   fees: { stateFee: 12, countyFeeRange: "$5–$10", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protective order proceedings",
+      howToClaim: "Filing fees and costs are waived for petitioners seeking domestic violence protective orders. Contact the County Clerk or the Vital Registration Office at (304) 558-2931.",
+      citation: "W. Va. Code § 48-27-206",
+    },
+  ],
   noIdWorkaround: "Contact the Vital Registration Office at (304) 558-2931 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

@@ -20,7 +20,13 @@ export const VT: StateMarriageRecords = {
   countyInfo: { officeTitle: "Town Clerk", notes: "Marriage certificates can also be obtained from the Town Clerk where the marriage took place. Vermont was the first state to establish civil unions (2000)." },
   fees: { stateFee: 10, countyFeeRange: "$10", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for abuse prevention order proceedings",
+      howToClaim: "Filing fees are waived for petitioners seeking relief from abuse orders. Contact the Town Clerk or Vital Records at (802) 863-7275.",
+      citation: "15 V.S.A. § 1103",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (802) 863-7275 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

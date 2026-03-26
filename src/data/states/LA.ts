@@ -20,7 +20,13 @@ export const LA: StateMarriageRecords = {
   countyInfo: { officeTitle: "Clerk of Court", notes: "Louisiana uses parishes instead of counties. Marriage certificates can be obtained from the Clerk of Court in the parish where the license was issued." },
   fees: { stateFee: 9, countyFeeRange: "$5–$15", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protective order proceedings",
+      howToClaim: "Filing fees and costs are waived for petitioners seeking protective orders under the Protection from Family Violence Act. Contact the Clerk of Court in the parish.",
+      citation: "La. R.S. § 46:2136.1",
+    },
+  ],
   specialNotes: ["Louisiana uses parishes instead of counties. Contact the Clerk of Court in the parish where the marriage took place.", "Louisiana offers 'covenant marriage' which has different legal requirements for dissolution."],
   noIdWorkaround: "Contact the Vital Records Registry at (504) 593-5100 to discuss alternative verification options.",
   lastVerified: "2025-03-01",

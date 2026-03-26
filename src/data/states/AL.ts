@@ -43,7 +43,13 @@ export const AL: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member", "Attorney"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protection order proceedings",
+      howToClaim: "Filing fees and costs are waived for petitioners seeking Protection from Abuse orders. Contact the Probate Judge's office.",
+      citation: "Ala. Code § 30-5-5",
+    },
+  ],
   specialNotes: [
     "Since August 29, 2019, Alabama no longer requires a wedding ceremony. Couples complete and submit a marriage certificate form to the county Probate Judge.",
   ],

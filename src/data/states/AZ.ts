@@ -25,7 +25,17 @@ export const AZ: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Attorney"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for order of protection proceedings",
+      howToClaim: "Filing fees and related record fees may be waived for protective order petitioners. Contact the Clerk of the Superior Court in your county.",
+      citation: "A.R.S. § 13-3602(S)",
+    },
+    {
+      eligibility: "Indigent individuals",
+      howToClaim: "File an Application to Defer or Waive Court Fees with the Superior Court. The court may waive record fees for qualifying individuals.",
+    },
+  ],
   specialNotes: [
     "Arizona marriage certificates are only available from the county Clerk of the Superior Court — the state does not maintain marriage records.",
   ],

@@ -20,7 +20,13 @@ export const IA: StateMarriageRecords = {
   countyInfo: { officeTitle: "County Recorder", notes: "Marriage certificates can also be obtained from the County Recorder where the license was issued." },
   fees: { stateFee: 15, countyFeeRange: "$6–$15", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protective order proceedings",
+      howToClaim: "Filing fees and costs are waived for petitioners seeking domestic abuse protective orders. Contact the County Recorder or Bureau of Health Statistics at (515) 281-4944.",
+      citation: "Iowa Code § 236.3(3)",
+    },
+  ],
   noIdWorkaround: "Contact the Bureau of Health Statistics at (515) 281-4944 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

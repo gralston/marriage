@@ -20,7 +20,13 @@ export const WI: StateMarriageRecords = {
   countyInfo: { officeTitle: "Register of Deeds", notes: "Marriage certificates can also be obtained from the Register of Deeds in the county where the license was issued." },
   fees: { stateFee: 20, countyFeeRange: "$10–$20", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for restraining order or injunction proceedings",
+      howToClaim: "Fees are waived for petitioners seeking a domestic abuse restraining order or injunction. Contact the Register of Deeds or Vital Records at (608) 266-1371.",
+      citation: "Wis. Stat. § 813.12(3)",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (608) 266-1371 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

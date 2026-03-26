@@ -43,7 +43,17 @@ export const CO: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for civil protection order proceedings",
+      howToClaim: "Fees are waived for petitioners in civil protection order cases. Contact the County Clerk and Recorder or Vital Records at (303) 692-2200.",
+      citation: "C.R.S. § 13-14-105",
+    },
+    {
+      eligibility: "Indigent individuals who cannot afford the fee",
+      howToClaim: "File a motion to waive fees based on financial hardship. The court may waive record fees for qualifying individuals.",
+    },
+  ],
   specialNotes: [
     "Colorado allows self-solemnization — couples can marry without an officiant.",
   ],

@@ -20,7 +20,13 @@ export const WY: StateMarriageRecords = {
   countyInfo: { officeTitle: "County Clerk", notes: "Marriage certificates can also be obtained from the County Clerk in the county where the license was issued." },
   fees: { stateFee: 13, countyFeeRange: "$5–$10", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for order of protection proceedings",
+      howToClaim: "Filing fees are waived for petitioners seeking orders of protection. Contact the County Clerk or Vital Statistics at (307) 777-7591.",
+      citation: "Wyo. Stat. § 35-21-105",
+    },
+  ],
   noIdWorkaround: "Contact Vital Statistics at (307) 777-7591 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

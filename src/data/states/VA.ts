@@ -20,7 +20,17 @@ export const VA: StateMarriageRecords = {
   countyInfo: { officeTitle: "Circuit Court Clerk", notes: "Marriage certificates can also be obtained from the Circuit Court Clerk in the city or county where the license was issued." },
   fees: { stateFee: 12, countyFeeRange: "$2–$12", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protective order proceedings",
+      howToClaim: "Fees may be waived when the record is needed in connection with a family abuse protective order. Contact the Circuit Court Clerk or Vital Records at (804) 662-6200.",
+      citation: "Va. Code § 16.1-253.1",
+    },
+    {
+      eligibility: "Indigent individuals who cannot afford the fee",
+      howToClaim: "Submit a written request with proof of financial hardship. The court may waive filing and record fees for indigent applicants.",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (804) 662-6200 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

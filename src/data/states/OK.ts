@@ -20,7 +20,13 @@ export const OK: StateMarriageRecords = {
   countyInfo: { officeTitle: "Court Clerk", notes: "Marriage certificates can also be obtained from the Court Clerk in the county where the license was issued." },
   fees: { stateFee: 15, countyFeeRange: "$5–$15", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protective order proceedings",
+      howToClaim: "Filing fees and costs are waived for petitioners seeking Victim Protective Orders. Contact the Court Clerk or Vital Records at (405) 426-8600.",
+      citation: "22 Okl. St. § 60.2",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (405) 426-8600 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

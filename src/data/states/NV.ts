@@ -21,7 +21,13 @@ export const NV: StateMarriageRecords = {
     paymentMethods: ["credit card", "check", "money order", "cash"],
   },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Attorney"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for temporary protective order proceedings",
+      howToClaim: "Filing fees and costs are waived for petitioners seeking temporary protective orders for domestic violence. Contact the County Recorder or County Clerk.",
+      citation: "NRS § 33.050",
+    },
+  ],
   specialNotes: [
     "Nevada marriage certificates are only available from the county — the state does not maintain marriage records.",
     "Clark County (Las Vegas) is the busiest marriage jurisdiction in the US. Visit clarkcountynv.gov/recorder or call (702) 671-0500.",

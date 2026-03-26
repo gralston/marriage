@@ -42,7 +42,13 @@ export const AK: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protective order proceedings",
+      howToClaim: "Fees are waived for petitioners seeking domestic violence protective orders. Contact the Bureau of Vital Statistics at (907) 465-3391.",
+      citation: "Alaska Stat. § 18.66.100(b)",
+    },
+  ],
   noIdWorkaround: "Contact the Bureau of Vital Statistics at (907) 465-3391 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

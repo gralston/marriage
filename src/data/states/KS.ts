@@ -20,7 +20,13 @@ export const KS: StateMarriageRecords = {
   countyInfo: { officeTitle: "District Court Clerk", notes: "Marriage certificates can also be obtained from the District Court Clerk in the county where the license was issued." },
   fees: { stateFee: 15, countyFeeRange: "$5–$14", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protection order proceedings",
+      howToClaim: "Filing fees and costs are waived for petitioners seeking protection from abuse orders. Contact the District Court Clerk or Vital Statistics at (785) 296-1400.",
+      citation: "K.S.A. § 60-3104",
+    },
+  ],
   noIdWorkaround: "Contact Vital Statistics at (785) 296-1400 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

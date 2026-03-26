@@ -20,7 +20,13 @@ export const MT: StateMarriageRecords = {
   countyInfo: { officeTitle: "Clerk of District Court", notes: "Marriage certificates can also be obtained from the Clerk of District Court in the county where the license was issued." },
   fees: { stateFee: 10, countyFeeRange: "$5–$10", paymentMethods: ["credit card", "check", "money order"] },
   requirements: { primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"], eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"] },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for order of protection proceedings",
+      howToClaim: "Filing fees and costs are waived for petitioners seeking orders of protection. Contact the Clerk of District Court or Vital Records at (406) 444-4228.",
+      citation: "Mont. Code Ann. § 40-15-203",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (406) 444-4228 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

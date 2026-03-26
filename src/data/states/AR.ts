@@ -43,7 +43,13 @@ export const AR: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for orders of protection",
+      howToClaim: "Filing fees and related costs are waived for petitioners seeking orders of protection. Contact the County Clerk or Vital Records at (501) 661-2336.",
+      citation: "Ark. Code Ann. § 9-15-204",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (501) 661-2336 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };

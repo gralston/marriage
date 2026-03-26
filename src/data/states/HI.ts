@@ -42,7 +42,13 @@ export const HI: StateMarriageRecords = {
     primaryId: ["Valid driver's license or state ID", "US passport", "Military ID"],
     eligibleRequestors: ["Either spouse", "Legal representative", "Immediate family member"],
   },
-  feeWaivers: [],
+  feeWaivers: [
+    {
+      eligibility: "Domestic violence victims needing records for protective order proceedings",
+      howToClaim: "Fees may be waived for petitioners seeking temporary restraining orders for protection. Contact the DOH Vital Records at (808) 586-4533.",
+      citation: "HRS § 586-3",
+    },
+  ],
   noIdWorkaround: "Contact Vital Records at (808) 586-4533 to discuss alternative verification options.",
   lastVerified: "2025-03-01",
 };
